@@ -16,7 +16,7 @@ def test_db_connects():
     database = os.getenv("POSTGRES_DB")
 
     connection_string = (
-        f"postgresql://{user}:{password}@localhost:5432/{database}"
+        f"postgresql://{user}:{password}@127.0.0.1:5432/{database}"
     )
 
     with psycopg.connect(connection_string) as conn:
